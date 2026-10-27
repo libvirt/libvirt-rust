@@ -1,6 +1,6 @@
 [package]
 name = "virt"
-version = "0.4.3"
+version = "0.5.0"
 edition = "2021"
 authors = ["Sahid Orentino Ferdjaoui <sahid.ferdjaoui@libremel.fr>",]
 license = "LGPL-2.1"
