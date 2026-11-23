@@ -325,8 +325,8 @@ impl Connect {
         flags: sys::virConnectFlags,
     ) -> Result<Connect, Error> {
         let mut ccreds: Vec<sys::virConnectCredentialType> = Vec::new();
-        for x in 0..auth.creds.len() {
-            ccreds.push(auth.creds[x].to_raw())
+        for cred in auth.creds.iter() {
+            ccreds.push(cred.to_raw())
         }
         let mut cauth =
             // Safe because Rust forces to allocate all attributes of
